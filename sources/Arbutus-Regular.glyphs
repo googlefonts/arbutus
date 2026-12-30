@@ -39530,6 +39530,10 @@ name = Fore;
 shapes = (
 {
 ref = c;
+},
+{
+pos = (48,0);
+ref = cedilla;
 }
 );
 width = 1364;
